@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.0-beta.12](https://github.com/iExec-Nox/nox-handle-sdk/compare/v0.1.0-beta.11...v0.1.0-beta.12) (2026-05-26)
+
+
+### ✍️ Changed
+
+* ensure viewACL data freshness ([#88](https://github.com/iExec-Nox/nox-handle-sdk/issues/88)) ([4dd7bde](https://github.com/iExec-Nox/nox-handle-sdk/commit/4dd7bde4901e7963551a4c0b95f2bdd54981c640))
+
 ## [0.1.0-beta.11](https://github.com/iExec-Nox/nox-handle-sdk/compare/v0.1.0-beta.10...v0.1.0-beta.11) (2026-05-20)
 
 
